@@ -108,8 +108,8 @@ https://www.figma.com/proto/rZceHiRKWNSi238avhFDaD/Untitled?page-id=0%3A1&node-i
 - 💼 UI/UX Designer
 - 🎨 Figma Designer
 - 🌐 Portfolio: https://dharaneeshwaran-designer.netlify.app
-- 💻 GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_USERNAME
+- 💻 GitHub: https://github.com/dharaneesh-44
+- 💼 LinkedIn:https://www.linkedin.com/in/dharaneeshwaran-m-a4a7792a3/
 
 ---
 
